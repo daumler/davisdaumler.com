@@ -74,6 +74,9 @@ header:
 #      share_alike: true
 #      allow_commercial: false
 
+plugins_js:
+  - navbar-dropdowns
+
 # Localization
 locale:
   date_format: 'Jan 2, 2006'

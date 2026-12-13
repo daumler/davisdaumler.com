@@ -71,6 +71,6 @@ My research advances our understanding of how population-level inequalities are 
 
 My postdoctoral research builds upon these insights by examining how changes to the political economy of wealth have affected the economic foundation of families. Drawing on a unique combination of institutional and demographic theories, my research investigates a key pathway by which government policies directly affect the wealth of American families---and maintain systems of racialized wealth inequality. 
 
-**I will be on the academic job market in August 2026.** If you have any questions, or if you would like to chat, please reach out to me!
+**I am on the academic job market for positions beginning in the 2027–28 academic year.** If you have any questions, or if you would like to chat, please reach out to me!
 
 {{< cta cta_text="DOWNLOAD CV" cta_link="/Daumler_CV/" cta_new_tab="true" >}}

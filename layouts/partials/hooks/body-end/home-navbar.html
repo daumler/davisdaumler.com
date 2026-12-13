@@ -1,9 +1,0 @@
-{{- if .IsHome }}
-<script>
-  // Keep the current-page highlight when the navbar has no section links to track.
-  if (document.body.dataset.target === '#navbar-main' &&
-      !document.querySelector('#navbar-main a[data-target^="#"]:not([data-target="#"])')) {
-    document.body.removeAttribute('data-spy');
-  }
-</script>
-{{- end }}

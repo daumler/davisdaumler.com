@@ -30,6 +30,10 @@ a:where(:any-link:not(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)) {
   color: #004a80;
 }
 
+:where(body:not(.dark) #profile .network-icon) a:where(:any-link) {
+  color: #00274c;
+}
+
 a:any-link:not(:where(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)):is(:hover, :focus-visible) {
   color: var(--light-link-hover-color);
 }

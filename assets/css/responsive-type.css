@@ -3,3 +3,10 @@
     font-size: 1.125em;
   }
 }
+
+/* Match the desktop text size once the biography and portrait sit side by side. */
+@media (min-width: 928px) and (max-width: 64rem) {
+  .page-body:has(> .wg-about-biography#home) {
+    font-size: inherit;
+  }
+}

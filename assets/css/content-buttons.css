@@ -1,0 +1,26 @@
+.dark .btn-outline-primary {
+  --outline-button-accent: #bbdefb;
+  color: var(--outline-button-accent);
+  border-color: currentColor;
+}
+
+.dark .btn-outline-primary:not(.disabled, :disabled):is(:hover, :focus-visible, :active) {
+  color: #23252f;
+  background-color: var(--outline-button-accent);
+  border-color: var(--outline-button-accent);
+}
+
+.dark .btn-outline-primary:focus-visible {
+  outline: 2px solid var(--dark-link-hover-color);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dark .btn-outline-primary {
+    transition:
+      color var(--link-hover-duration) ease,
+      background-color var(--link-hover-duration) ease,
+      border-color var(--link-hover-duration) ease,
+      box-shadow 150ms ease;
+  }
+}

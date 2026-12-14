@@ -1,0 +1,51 @@
+.dark {
+  --dark-panel-shadow-color: rgba(255, 255, 255, 0.11);
+}
+
+.dark,
+.dark .cta-group {
+  --dark-panel-shadow:
+    0 0.125rem 0.25rem var(--dark-panel-shadow-color),
+    inset 0 0.125rem 0.25rem -0.075rem var(--dark-panel-shadow-color);
+}
+
+.dark .cta-group {
+  --dark-panel-shadow-color: rgba(255, 255, 255, 0.08);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cta-group .btn-primary {
+    transition:
+      color var(--link-hover-duration) ease,
+      background-color var(--link-hover-duration) ease,
+      border-color var(--link-hover-duration) ease,
+      box-shadow 150ms ease;
+  }
+}
+
+.dark #navbar-main {
+  --navbar-panel-shadow: var(--dark-panel-shadow);
+}
+
+:where(body:not(.dark)) .cta-group .btn-primary:is(:hover, :focus-visible) {
+  background-color: var(--light-link-hover-color);
+  border-color: var(--light-link-hover-color);
+}
+
+.cta-group .btn-primary:hover:not(:focus-visible) {
+  box-shadow: 0 0.1875rem 0.5rem rgba(0, 39, 76, 0.18);
+}
+
+.dark .cta-group .btn-primary:is(:hover, :focus-visible) {
+  background-color: var(--dark-link-hover-color);
+  border-color: var(--dark-link-hover-color);
+}
+
+.dark .cta-group .btn-primary:hover:not(:focus-visible) {
+  box-shadow: var(--dark-panel-shadow);
+}
+
+.dark .cta-group .btn-primary:focus-visible {
+  outline: 2px solid var(--dark-link-hover-color);
+  outline-offset: 3px;
+}

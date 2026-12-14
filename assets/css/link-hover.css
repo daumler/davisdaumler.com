@@ -1,0 +1,39 @@
+:root {
+  --light-link-hover-color: #1674c1;
+  --dark-link-hover-color: #7ccaff;
+  --link-hover-duration: 350ms;
+}
+
+#navbar-main {
+  --navbar-hover-color: var(--light-link-hover-color);
+}
+
+.dark #navbar-main {
+  --navbar-hover-color: var(--dark-link-hover-color);
+}
+
+#navbar-main :is(.navbar-brand, .nav-link, .navbar-toggler):is(:hover, :focus-visible) {
+  /* Override the theme's active-link color while retaining its bold weight. */
+  color: var(--navbar-hover-color) !important;
+}
+
+#navbar-main .navbar-toggler:focus-visible {
+  outline: 2px solid var(--navbar-hover-color) !important;
+  outline-offset: 2px;
+}
+
+a:where(:any-link:not(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)) {
+  transition-duration: var(--link-hover-duration);
+}
+
+:where(body:not(.dark)) a:where(:any-link:not(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)) {
+  color: #004a80;
+}
+
+a:any-link:not(:where(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)):is(:hover, :focus-visible) {
+  color: var(--light-link-hover-color);
+}
+
+.dark a:any-link:not(:where(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)):is(:hover, :focus-visible) {
+  color: var(--dark-link-hover-color);
+}
